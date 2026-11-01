@@ -1,7 +1,7 @@
 <div align="center">
 <h2>PrimeDepth: Efficient Monocular Depth Estimation with a Stable Diffusion Preimage</h2>
 
-[**Denis Zavadski**](https://scholar.google.com/citations?user=S7mDg00AAAAJ)<sup>\*</sup>&emsp;·&emsp;[**Damjan Kalšan**](https://scholar.google.com/citations?user=6NAxnFUAAAAJ)<sup>\*</sup>&emsp;·&emsp;[**Carsten Rother**](https://scholar.google.com/citations?user=N_YNMIMAAAAJ)
+[**Denis Zavadski**](https://sipirius.github.io/)<sup>\*</sup>&emsp;·&emsp;[**Damjan Kalšan**](https://scholar.google.com/citations?user=6NAxnFUAAAAJ)<sup>\*</sup>&emsp;·&emsp;[**Carsten Rother**](https://scholar.google.com/citations?user=N_YNMIMAAAAJ)
 
 Computer Vision and Learning Lab,<br/>
 IWR, Heidelberg University
